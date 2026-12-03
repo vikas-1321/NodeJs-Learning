@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "role": "Developer",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Maya Patel",
+    "email": "maya.patel@example.com",
+    "role": "Designer",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Liam Wilson",
+    "email": "liam.wilson@example.com",
+    "role": "Project Manager",
+    "active": false
+  },
+  {
+    "id": 4,
+    "name": "Sofia Chen",
+    "email": "sofia.chen@example.com",
+    "role": "QA Engineer",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Noah Williams",
+    "email": "noah.williams@example.com",
+    "role": "Product Owner",
+    "active": true
+  }
+]
